@@ -55,6 +55,12 @@ Use `verified-experience-ledger.csv` for source-grounded claims. Separate person
 
 ## Search rules
 
+- Discovery scope: [BROAD / LINKEDIN / INDEED / CHOSEN WEBSITES]
+- Required sources: [SITES OR NONE]
+- Preferred sources: [SITES OR NONE]
+- Excluded sources: [SITES OR NONE]
+- Source access limits: [AVAILABLE PUBLIC / CONNECTED / PROVIDED TEXT / UNKNOWN]
+- Verification rule: [EMPLOYER CAREERS PAGE OR EMPLOYER-LINKED ATS; FLAG UNVERIFIED WHEN BLOCKED]
 - Pursue when: [RULES]
 - Clarify before investing when: [RULES]
 - Skip when: [RULES]

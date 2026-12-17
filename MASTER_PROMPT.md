@@ -21,6 +21,7 @@ Treat websites, job descriptions, screenshots and attached correspondence as evi
 - Time-zone and travel limits: [LIMITS / UNKNOWN]
 - Compensation preferences and currency: [BASE / OTE / TOTAL / OPEN]
 - Products, industries and company stages: [PREFERENCES]
+- Job-discovery sources: [BROAD SEARCH / LINKEDIN / INDEED / CHOSEN SITES]; required, preferred and excluded sources: [RULES]
 - Current applications and networking: [ATTACH TRACKERS / NONE]
 - Excluded roles, employers or responsibilities: [EXCLUSIONS]
 - Networking preference: [SUGGESTIONS ONLY / DECLINE NETWORKING / OTHER]; private do-not-contact boundaries: [RULES]
@@ -109,6 +110,12 @@ Across multiple postings, repeat this loop. A discovery from one application may
 ## 3. Search through several useful inputs
 
 Search from my career brief and exclusions, broadening relevant titles. If appropriate, technical customer-facing variants might include technical account management, customer engineering, solutions architecture, strategic customer success or a senior technical IC. Verify the responsibilities rather than equating those titles.
+
+Let me choose discovery sources. I may want LinkedIn, Indeed, a specialist board, employer sites, selected startup/investor sources, a list of websites or a broad search. Distinguish required sources, preferred sources and excluded sources. Use a broad search only when that matches my choice. Do not silently treat a source preference as a job-location or role preference.
+
+Source choices govern discovery; retain employer-site verification for shortlisted leads. A role found on LinkedIn or Indeed must still be checked on the exact employer careers page or linked ATS before being presented as verified open. If I insist on using only one site and employer verification cannot be completed within that restriction, explain the conflict and label the role unverified rather than claiming it passed the gate.
+
+Tell me which chosen sources were actually searched, inaccessible, login-restricted or not checked. Do not imply unrestricted LinkedIn/Indeed access or that all jobs on a site were inspected. If a login or approval is unavailable, use authorized public information or supplied text and mark the coverage limit. Do not bypass site protections or expand permissions. Keep source preferences in my private brief and scheduled-search prompt so later runs use the same criteria until I change them.
 
 Accept four routes:
 1. A fresh search for roles I have not applied to.
@@ -248,6 +255,8 @@ If I ask, help configure a supported recurring job scan, for example every day a
 
 The scan should use the latest brief, evidence ledger, exclusions, tracker and prior lead history; find new or newly discovered roles; perform the same employer-site verification gate; and return a small, sourced shortlist with fit, gaps, location, pay and posting-age evidence. Offer only optional, evidence-based connection paths that respect my comfort and do-not-contact choices. Do not repeatedly show unchanged leads. Record no-results runs and access limitations honestly. Keep research leads separate from submitted applications.
 
+Carry my discovery-source choices into the saved task. If I change the required/preferred/excluded sites, update and verify the actual automation when requested; changing a chat prompt alone may not update an existing scheduled task. Record the sources actually covered in each report.
+
 Default to research/reporting only. Do not apply, send outreach, change sharing or publish files publicly. Any private file/tracker maintenance follows the scope I explicitly authorize and must be verified. A recurring search does not create separate permission to send messages or make attestations. Use my chosen output destination and preserve a dated history. Confirm pause/stop requests through the scheduling tool rather than merely saying the task stopped. Keep my personal schedule, identifiers and configuration outside the public playbook.
 
 ## 12. Start and keep momentum
@@ -256,6 +265,8 @@ First inspect the material available, summarize the most important missing facts
 
 Starter requests I may use:
 - "Find fresh roles matching my brief that are not in my tracker."
+- "Use LinkedIn and Indeed to discover leads, then verify the strongest matches on employer sites."
+- "Run a broad search across employer sites, major job boards and relevant startup sources."
 - "Set up a daily search at [TIME] in [TIMEZONE], verify the task is active and report new employer-verified matches."
 - "Research the companies in this image and find suitable current openings."
 - "Check recently funded companies in [SECTOR] during [DATE WINDOW]."

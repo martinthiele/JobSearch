@@ -13,9 +13,13 @@ Inputs:
 - Priority: [LEADERSHIP / IC / BOTH]
 - Shortlist size: [COUNT]
 - Exclusions: [EXCLUSIONS]
+- Discovery sources: [BROAD SEARCH / LINKEDIN / INDEED / SELECTED WEBSITES]
+- Required / preferred / excluded sources: [RULES]
 - Networking preference and private boundaries: [OPTIONAL SUGGESTIONS / DECLINE / DO-NOT-CONTACT RULES]
 
 Search current company career pages and major ATS boards. LinkedIn, Indeed, search engines, newsletters and funding lists can supply leads; verify each shortlisted job on its employer or employer-linked ATS page.
+
+Honor my chosen discovery sources. State what was actually searched and which sites were inaccessible, login-restricted or not checked. Do not imply exhaustive access to a platform. Source preferences do not change location or role constraints. Retain the employer-verification gate; if my source restriction prevents verification, explain that and label the lead unverified. Do not bypass access controls.
 
 For each result provide:
 - Company, exact title, requisition ID and direct job/application URL.

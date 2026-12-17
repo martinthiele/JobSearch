@@ -8,6 +8,8 @@ Created by **Martin Thiele** to share a repeatable approach with colleagues navi
 
 **If updating a resume feels overwhelming, start smaller:** [describe one real example and draft one bullet](docs/14-getting-started-without-a-perfect-resume.md). Rough notes are enough. Keep the original and decide what to change after you see the draft.
 
+**Sharing with a colleague?** Use [the friendly note and find-it-yourself instructions](SHARING.md), including a Google query, an LLM search prompt and the address to type manually.
+
 ## What this system does
 
 | Stage | Your input | AI-assisted work | Your decision |
@@ -66,6 +68,7 @@ To begin a search:
 - **Verify on the employer's own careers site or its linked ATS before recommending a role or tailoring an application.** Open the exact role and application route; check location and mandatory requirements. An old search result, social post or aggregator listing is only a lead. If verification is blocked, label the role unverified.
 - Verify a role's actual responsibilities. A manager title may have no direct reports; a customer role may be sales, support or production engineering.
 - Confirm the employer can hire where you live. Remote does not mean worldwide, and some feeds group hybrid with remote.
+- Choose your discovery sources: LinkedIn, Indeed, selected websites or a broad search. Employer-site verification still applies, and the report should state which sources were actually checked.
 - Keep personal, team and company-wide results distinct. Never invent skills, degrees, dates, relationships or metrics.
 - Record the exact employer, role and requisition. A rejection for one role does not close every role at the company.
 - A tailored resume is not an application. A draft is not a sent message. Silence is not a rejection.

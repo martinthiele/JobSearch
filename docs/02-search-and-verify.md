@@ -8,6 +8,20 @@ Start with employer careers pages, LinkedIn Jobs and Indeed. Expand to startup j
 
 Ask for a manageable shortlist with direct job links. A broad pass can discover companies; a second pass should verify the strongest roles in detail.
 
+## Choose your discovery sites
+
+The candidate controls the sources. Choose LinkedIn, Indeed, a specialist board, a list of sites or a broad search across employers and multiple boards. Separate required sources from preferences and exclusions in the private career brief.
+
+Example requests:
+
+> Use LinkedIn and Indeed to find leads, then verify suitable roles on each employer's careers page or linked ATS. Tell me which sources you actually checked.
+
+> Search broadly across employer sites, major job boards and relevant startup/funding sources using my role and location constraints.
+
+> Prefer [SITE LIST] and exclude [SITES]. Keep employer verification mandatory and report any access limits.
+
+A platform preference does not create account access or guarantee exhaustive coverage. If a required site is inaccessible, state that clearly. A discovery-source restriction does not justify describing an unverified listing as an open employer-confirmed role.
+
 ## Verification checklist
 
 | Question | Evidence to collect |

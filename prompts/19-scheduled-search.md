@@ -9,6 +9,7 @@ Requested schedule: [EVERY DAY / CHOSEN DAYS] at [TIME], timezone [IANA TIMEZONE
 First intended run: [DATE OR NEXT OCCURRENCE].
 Output destination: [THIS CHAT / SUPPORTED DESTINATION].
 Sources and private files: [AUTHORIZED INPUTS].
+Discovery-source preferences: [LINKEDIN / INDEED / SELECTED SITES / BROAD; REQUIRED / PREFERRED / EXCLUDED].
 Shortlist size: [SMALL NUMBER].
 Networking preference: [OPTIONAL SUGGESTIONS / DECLINED; PRIVATE DO-NOT-CONTACT RULES].
 Allowed file/tracker maintenance: [SCOPE OR REPORT ONLY].
@@ -16,6 +17,8 @@ Allowed file/tracker maintenance: [SCOPE OR REPORT ONLY].
 First inspect existing relevant tasks to avoid duplication. Confirm time/timezone and execution environment using the tools available. Preserve unrelated tasks. If a scheduler is available, create or update the task and read back its active status and saved schedule. Tell me whether it is device-only and what must remain available. If scheduling is unavailable or blocked, say so; do not claim this prompt created an automation.
 
 Each run should find newly posted, newly discovered or previously missed suitable roles, using official employer careers pages and linked ATS boards. Other job boards, social/company lists and dated funding announcements can supply leads.
+
+Respect my selected discovery sources and report actual coverage and inaccessible sites. Retain employer-site verification even for leads from a chosen board. Do not silently widen a required-source rule, pretend to have searched a blocked platform or bypass access controls. If my requested source rules prevent verification, keep that lead unverified. When I change source preferences, update and verify the saved task rather than assuming a chat edit changed the scheduler.
 
 Make employer verification mandatory before recommending a role as open: inspect the exact posting and application route, confirm location eligibility and mandatory requirements, and record source/date checked. An indexed snippet, social post or old description is not enough. Mark blocked or unclear leads unverified. Do not submit anything just to test the route.
 

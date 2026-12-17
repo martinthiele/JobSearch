@@ -1,5 +1,11 @@
 # Changes
 
+## v04
+
+- Added a ready-to-send sharing note, manual-address fallback, Google query and LLM repository-finder prompt.
+- Added explicit LinkedIn, Indeed, selected-site and broad-search preferences to the master prompt, brief and scheduled-search setup.
+- Preserved mandatory employer-site verification and transparent reporting of source-access limits.
+
 ## v03
 
 - Added a low-pressure first-step exercise and prompt: one real example, rough notes, a reversible draft and candidate-reviewed wording.

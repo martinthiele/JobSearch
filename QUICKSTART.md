@@ -22,6 +22,8 @@ Paste [the starter prompt](START_HERE_PROMPT.md) or the longer [master prompt](M
 
 Set target work, location eligibility, remote/hybrid preferences, travel, salary preferences, leadership versus IC scope and honest technical comfort. Leave unknowns unknown.
 
+Choose where to discover jobs too: LinkedIn, Indeed, specific websites or a broad search. Identify any sources that are required, preferred or excluded. These choices do not remove the need to verify shortlisted roles on the employer's site or linked ATS. The AI should report any chosen source it could not access.
+
 Populate `verified-experience-ledger.csv` with claims you can support. Label your contribution, your team's contribution and company-level results separately. Capture incomplete education accurately.
 
 Choose the [leadership questionnaire](templates/leadership-questionnaire.md) or [IC questionnaire](templates/ic-questionnaire.md) to build the first stories. Optional sanitized recommendation samples can help uncover strengths you have not described; use [the recommendation workflow](docs/11-questionnaires-and-recommendations.md) to verify what is behind the praise.
